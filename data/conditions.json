@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T20:37:28.027145Z",
+  "updated_at": "2026-12-26T01:17:21.927564Z",
   "season": "2026-2027",
   "water": {
     "preferred": "sensor",
     "sensor": {
-      "temperature_c": 2.5,
-      "measured_at": "2026-12-25T22:07:31.201000+02:00",
+      "temperature_c": 2.62,
+      "measured_at": "2026-12-26T02:37:40.088000+02:00",
       "station": "Rastilan uimaranta",
       "depth_m": -0.2,
       "modelled": false,
@@ -13,22 +13,22 @@
       "source_url": "https://uiras.fvh.io/"
     },
     "model": {
-      "temperature_c": 3.3,
-      "measured_at": "2026-12-25T22:30",
+      "temperature_c": 3.4,
+      "measured_at": "2026-12-26T03:15",
       "station": "Vartiokylanlahti (mallinnettu)",
       "depth_m": null,
       "modelled": true,
       "source": "Open-Meteo Marine",
       "source_url": "https://open-meteo.com/en/docs/marine-weather-api"
     },
-    "difference_c": -0.8
+    "difference_c": -0.78
   },
   "air": {
-    "temperature_c": 4.1,
-    "wind_speed_ms": 5.5,
-    "wind_direction_deg": 216.0,
-    "humidity_pct": 91.0,
-    "measured_at": "2026-12-25T20:30:00Z",
+    "temperature_c": 4.3,
+    "wind_speed_ms": 6.9,
+    "wind_direction_deg": 213.0,
+    "humidity_pct": 95.0,
+    "measured_at": "2026-12-26T01:10:00Z",
     "station": "Helsinki Kumpula",
     "source": "Ilmatieteen laitos, avoin data",
     "source_url": "https://www.ilmatieteenlaitos.fi/avoin-data"
